@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "Space Mono";
+  src: url(./font/SpaceMono-Regular.ttf);
+}
+
+@import "tailwindcss";
+
+.active-tip {
+  @apply bg-[#32b1a5] text-[#00474b];
+}
+
+@theme {
+  --font-data: "Space Mono", "sans-serif";
+}

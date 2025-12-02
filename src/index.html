@@ -1,0 +1,113 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="font-data bg-[#c5e4e7] h-screen">
+    <div class="text-[#00474b text-center text-3xl p-4 font-semibold h-auto">
+      <p>S P L I</p>
+      <p>T T E R</p>
+    </div>
+
+    <div class="lg:px-32 flex flex-col justify-center items-center">
+      <section
+        class="bg-white h-auto w-full px-8 py-5 rounded-3xl flex flex-col gap-10 lg:flex-row"
+      >
+        <div class="h-auto lg:w-1/2">
+          <div class="space-y-4">
+            <div>
+              <p class="py-2 text-2xl text-[#8f9596] font-semibold">Bill</p>
+              <input
+                type="text"
+                name=""
+                placeholder="0"
+                class="w-full rounded-lg h-14 text-[#00474b] px-3 placeholder:text-2xl placeholder:fixed text-right text-3xl font-bold bg-[#e3eef2] hover:bg-[#cfd9dd] focus:outline-[#7cbbb1] caret-green-500 js-bill-input"
+              />
+            </div>
+            <div>
+              <p class="py-2 text-2xl text-[#8f9596] font-semibold">
+                Select Tip %
+              </p>
+              <div
+                class="grid grid-cols-2 lg:grid-cols-3 gap-5 font-bold text-3xl text-white"
+              >
+                <button
+                  class="bg-[#00474b] hover:bg-[#006d73] active:bg-[#00474b] p-3 h-14 rounded-lg w-auto js-tip-button"
+                >
+                  5%
+                </button>
+                <button
+                  class="bg-[#00474b] hover:bg-[#006d73] active:bg-[#00474b] p-3 h-14 rounded-lg w-auto js-tip-button"
+                >
+                  10%
+                </button>
+                <button
+                  class="bg-[#00474b] hover:bg-[#006d73] active:bg-[#00474b] p-3 h-14 rounded-lg w-auto js-tip-button"
+                >
+                  15%
+                </button>
+                <button
+                  class="bg-[#00474b] hover:bg-[#006d73] active:bg-[#00474b] p-3 h-14 rounded-lg w-auto js-tip-button"
+                >
+                  25%
+                </button>
+                <button
+                  class="bg-[#00474b] hover:bg-[#006d73] active:bg-[#00474b] p-3 h-14 rounded-lg w-auto js-tip-button"
+                >
+                  50%
+                </button>
+                <input
+                  type="text"
+                  placeholder="Custom"
+                  class="placeholder:text-center bg-[#e3eef2] hover:bg-[#cfd9dd] text-[#00474b] p-3 h-14 rounded-lg w-auto focus:outline-[#7cbbb1] text-right caret-green-500 js-custom-tip-input"
+                />
+              </div>
+            </div>
+            <div>
+              <p class="py-2 text-2xl text-[#8f9596] font-semibold">
+                Number of People
+              </p>
+              <input
+                type="text"
+                name=""
+                placeholder="0"
+                class="w-full rounded-lg h-14 text-[#00474b] px-3 placeholder:text-2xl placeholder:fixed text-right text-3xl bg-[#e3eef2] hover:bg-[#cfd9dd] font-bold focus:outline-[#da7050] caret-[#db5e38] js-people-input"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-[#00474b] rounded-3xl h-auto lg:w-1/2 px-6 pt-10 pb-6 space-y-3 lg:space-y-8 flex flex-col"
+        >
+          <div class="flex justify-between items-center">
+            <div>
+              <p class="font-semibold text-2xl text-white">Tip Amount</p>
+              <p class="font-semibold text-[#518b8f]">/ person</p>
+            </div>
+            <p class="font-bold text-4xl text-[#32b1a5] js-tip-amount-output">
+              $0.00
+            </p>
+          </div>
+          <div class="flex justify-between items-center mb-5 lg:mb-auto">
+            <div>
+              <p class="font-semibold text-2xl text-white">Total</p>
+              <p class="font-semibold text-[#518b8f]">/ person</p>
+            </div>
+            <p class="font-bold text-4xl text-[#32b1a5] js-total-output">
+              $0.00
+            </p>
+          </div>
+          <p
+            class="p-3 h-14 rounded-lg align-bottom w-full text-center text-2xl font-bold text-[#00474b] bg-[#32b1a5] hover:bg-[#40dece] active:bg-[#32b1a5] cursor-pointer js-reset-button"
+          >
+            RESET
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
